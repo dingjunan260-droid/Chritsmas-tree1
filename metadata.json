@@ -1,0 +1,7 @@
+{
+  "name": "Merry Christmas WebGL",
+  "description": "A 3D interactive Christmas experience featuring a particle tree, photo nebula, and hand gesture control using MediaPipe and React Three Fiber.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
